@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; script-src 'self'">
+<title>Swiggy Study Tables</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="stage">
+  <section class="intro" aria-label="About this prototype">
+    <p class="tag">Food for Thought 2.0</p>
+    <h1>Swiggy Study Tables</h1>
+    <p>Book a restaurant table near campus until 6 PM, at one fixed price.</p>
+    <div class="switch" role="tablist" aria-label="Choose a view">
+      <button role="tab" id="tab-student" data-act="view" data-v="student">Student app</button>
+      <button role="tab" id="tab-partner" data-act="view" data-v="partner">Restaurant app</button>
+    </div>
+    <div id="clock"></div>
+  </section>
+  <section class="phone" aria-label="Phone">
+    <div class="status"><span id="time">2:30</span><span class="notch"></span><span class="bars" aria-hidden="true"><i></i><i></i><i></i><b></b></span></div>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <div id="app"></div>
+    <div id="sheet"></div>
+  </section>
+  <aside class="behind" id="behind" aria-label="Behind the screen"></aside>
+</main>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
